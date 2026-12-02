@@ -1,6 +1,9 @@
 # Local metadata
 .DS_Store
 
+# Local poster materials
+/poster/
+
 # Lean dependencies and build outputs
 **/.lake/
 **/build/

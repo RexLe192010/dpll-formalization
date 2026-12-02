@@ -21,8 +21,8 @@ model-extension and model-recovery results.
 
 ## Layout
 
-- `lean/`: source modules, dependency manifest, and Lean configuration.
-- `poster/`: full-size and letter-size poster PDFs, each with a LaTeX source.
+The `lean/` directory contains source modules, the dependency manifest, and Lean
+configuration.
 
 The files under `lean/` are copied unchanged from the completed Project 3
 submission. Its inherited `README.md` and `CHAPTER-MAPPING.md` describe a broader
@@ -66,17 +66,6 @@ an isolated build directory, and all four axiom reports matched the expectations
 above. This check reused the existing local dependency cache; it did not test a
 fresh dependency download. The copied source and configuration files match the
 original submission byte for byte.
-
-## Poster
-
-Edit `poster/mp3b-sat-poster.tex`. Compile the main poster before compiling the
-letter-size wrapper, which embeds the generated full-size PDF:
-
-```sh
-cd poster
-pdflatex mp3b-sat-poster.tex
-pdflatex mp3b-sat-poster-letter.tex
-```
 
 ## Provenance
 
