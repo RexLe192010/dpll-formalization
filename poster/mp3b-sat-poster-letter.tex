@@ -1,0 +1,27 @@
+% Letter-size print version of the full-size poster.
+% Edit poster content in mp3b-sat-poster.tex, then compile in this order:
+%   pdflatex mp3b-sat-poster.tex
+%   pdflatex mp3b-sat-poster-letter.tex
+% Run both commands from this folder. This wrapper keeps the print version
+% synchronized with the full-size PDF without duplicating its content.
+\documentclass{article}
+\usepackage[paperwidth=11in,paperheight=8.5in,margin=0in]{geometry}
+\usepackage{graphicx}
+\usepackage{eso-pic}
+\usepackage{hyperref}
+\hypersetup{
+  pdftitle={Formalizing DPLL-Based SAT Solving in Lean 4 - letter-size print version},
+  pdfauthor={Xinyi (Rex) Le}
+}
+\pagestyle{empty}
+\begin{document}
+% Center a 10.5 x 7 inch rendering on an 11 x 8.5 inch landscape page.
+\AddToShipoutPictureBG*{%
+  \AtPageLowerLeft{%
+    \put(\LenToUnit{0.25in},\LenToUnit{0.75in}){%
+      \includegraphics[width=10.5in]{mp3b-sat-poster.pdf}%
+    }%
+  }%
+}
+\null
+\end{document}

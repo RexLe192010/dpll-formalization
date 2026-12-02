@@ -1,0 +1,26 @@
+# Local metadata
+.DS_Store
+
+# Lean dependencies and build outputs
+**/.lake/
+**/build/
+*.olean
+*.ilean
+*.trace
+
+# LaTeX intermediates (keep source and final PDFs)
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+
+# Temporary work
+/tmp/
+__pycache__/
+*.pyc
